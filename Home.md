@@ -175,8 +175,7 @@ The rest of the specification explores the first alternative
     - A *sorted* list of *Newsfeed activity*, *Discussion threads*, *Newsfeed posts* which can have associated *Likes*, *Shares* and *Comments*, shown in a social-newtork-like fashion
     - Discussion threads
 
-JeanMiCarter's note: I think this should be merged into newsfeed. The Newsfeed effectively contains everything that the current filter status allows. And you can have a big entry bar at the top to enter either a simple post or a question/beginning of a discussion thread. So in the newsfeed you can see new discussions appear as they are started. There should simply be a filter round the top to display only events/questions(discussions)/user status updates/comments or any combination of these.  
-guillefix's note: Ok, yeah.  
+ note: I think this should be merged into newsfeed. The Newsfeed effectively contains everything that the current filter status allows. And you can have a big entry bar at the top to enter either a simple post or a question/beginning of a discussion thread. So in the newsfeed you can see new discussions appear as they are started. There should simply be a filter round the top to display only events/questions(discussions)/user status updates/comments or any combination of these.
 
       - Each discussion thread can be opened if clicked on, and is composed of *discussion thread posts*, working similarly to a forum.
       - Actions
